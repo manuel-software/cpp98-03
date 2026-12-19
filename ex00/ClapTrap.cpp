@@ -54,19 +54,19 @@ ClapTrap &  ClapTrap::operator = ( ClapTrap const & rhs )
 
 /* Getters */
 std::string	ClapTrap::getName( void ) const { return _name; }
-uint	ClapTrap::getHitPoints( void ) const { return _hitPoints; }
-uint	ClapTrap::getEnergyPoints( void ) const { return _energyPoints; }
-uint	ClapTrap::getAttackDamage( void ) const {return _attackDamage; }
+unsigned int	ClapTrap::getHitPoints( void ) const { return _hitPoints; }
+unsigned int	ClapTrap::getEnergyPoints( void ) const { return _energyPoints; }
+unsigned int	ClapTrap::getAttackDamage( void ) const {return _attackDamage; }
 
 /* Setters */
 void	ClapTrap::setName( std::string const & name ) { _name = name; }
-void	ClapTrap::setHitPoints( uint const hitPoints ) { _hitPoints = hitPoints; }
-void	ClapTrap::setEnergyPoints( uint const energyPoints ) { _energyPoints = energyPoints; }
-void	ClapTrap::setAttackDamage( uint const attackDamage ) { _attackDamage = attackDamage; }
+void	ClapTrap::setHitPoints( unsigned int const hitPoints ) { _hitPoints = hitPoints; }
+void	ClapTrap::setEnergyPoints( unsigned int const energyPoints ) { _energyPoints = energyPoints; }
+void	ClapTrap::setAttackDamage( unsigned int const attackDamage ) { _attackDamage = attackDamage; }
 
 void	ClapTrap::attack( const std::string & target )
 {
-	uint		energy = getEnergyPoints();
+	unsigned int		energy = getEnergyPoints();
 	std::string	name = getName();
 
 	if (!energy) {
@@ -79,9 +79,9 @@ void	ClapTrap::attack( const std::string & target )
 	setEnergyPoints(energy - 1);
 }
 
-void	ClapTrap::takeDamage( uint amount )
+void	ClapTrap::takeDamage( unsigned int amount )
 {
-	uint		hitpoints = getHitPoints();
+	unsigned int		hitpoints = getHitPoints();
 	std::string	name = getName();
 
 	if (!hitpoints) {
@@ -99,9 +99,9 @@ void	ClapTrap::takeDamage( uint amount )
 	}
 }
 
-void	ClapTrap::beRepaired( uint amount )
+void	ClapTrap::beRepaired( unsigned int amount )
 {
-	uint		energy = getEnergyPoints();
+	unsigned int		energy = getEnergyPoints();
 	std::string	name = getName();
 
 	if (!energy) {
