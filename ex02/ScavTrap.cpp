@@ -46,7 +46,7 @@ ScavTrap &  ScavTrap::operator = ( ScavTrap const & rhs )
 
 void	ScavTrap::attack( const std::string & target )
 {
-	uint		energy = getEnergyPoints();
+	unsigned int		energy = getEnergyPoints();
 	std::string	name = getName();
 
 	if (!energy) {
