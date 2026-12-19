@@ -1,0 +1,27 @@
+ClapTrap String constructor called
+----------------------------------------
+ClapTrap
+Name: Beep
+Hit Points: 10
+Energy Points: 10
+Attack Damage: 0
+----------------------------------------
+
+ClapTrap Beep attacks Jerry, causing 0 points of damage!
+ClapTrap Beep attacks Jerry, causing 0 points of damage!
+ClapTrap Beep attacks Jerry, causing 0 points of damage!
+ClapTrap Beep attacks Jerry, causing 0 points of damage!
+ClapTrap Beep attacks Jerry, causing 0 points of damage!
+ClapTrap Beep attacks Jerry, causing 0 points of damage!
+ClapTrap Beep attacks Jerry, causing 0 points of damage!
+ClapTrap Beep attacks Jerry, causing 0 points of damage!
+ClapTrap Beep attacks Jerry, causing 0 points of damage!
+ClapTrap Beep takes 5 damage! HP:5
+ClapTrap Beep repairs 1 hitpoints! HP:6
+ClapTrap Beep doesn't have any more energy!
+ClapTrap Beep takes 6 damage! HP:0
+ClapTrap Beep can't take any more damage!
+ClapTrap Default constructor called
+ClapTrap Assignment operator called
+ClapTrap Destructor called
+ClapTrap Destructor called

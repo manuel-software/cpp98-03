@@ -1,0 +1,26 @@
+ClapTrap protected constructor called
+FragTrap String constructor called
+----------------------------------------
+FragTrap
+Name: Sceeve
+Hit Points: 100
+Energy Points: 100
+Attack Damage: 30
+----------------------------------------
+
+FragTrap Sceeve attacks other, causing 30 points of damage!
+FragTrap Sceeve attacks other, causing 30 points of damage!
+ClapTrap Sceeve takes 5 damage! HP:95
+ClapTrap Sceeve repairs 1 hitpoints! HP:96
+ClapTrap Sceeve repairs 1 hitpoints! HP:97
+ClapTrap Sceeve takes 7 damage! HP:90
+ClapTrap Sceeve takes 2 damage! HP:88
+FragTrap is high fiving everyone!
+ClapTrap Default protected constructor called
+FragTrap Default constructor called
+FragTrap Assignment operator called
+ClapTrap Assignment operator called
+FragTrap Destructor called
+ClapTrap Destructor called
+FragTrap Destructor called
+ClapTrap Destructor called
